@@ -16,6 +16,8 @@ Systemet är designat för döva och hörselskadade som behöver tillgång till 
 
 Koden är fri att använda - licens i slutet av det här dokumentet. 
 
+> Det här är ett personligt hobbyprojekt som jag byggt för eget bruk och lagt upp ifall det är till nytta för någon annan. Jag jobbar på det på fritiden, så issues och PR:ar är välkomna men svar kan dröja. Använd på egen risk.
+
 ### Viktiga funktioner
 
 - **Automatisk detektering av VMA-nödutssändningar** (PTY-koder 30/31)
